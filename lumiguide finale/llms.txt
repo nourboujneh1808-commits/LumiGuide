@@ -1,0 +1,22 @@
+# LumiGuide
+
+> LumiGuide is an intelligent beauty brand in Tunisia offering a smart beauty device that analyzes skin, creates personalized skincare routines and guides users through makeup. The website offers beauty devices, skincare products and accessories.
+
+## Main Pages
+
+- [Home](https://lumiguide-nour.vercel.app/index.html): Discover LumiGuide and its intelligent beauty technology.
+- [Boutique](https://lumiguide-nour.vercel.app/boutique.html): Explore all LumiGuide products and accessories.
+- [LumiGuide Pro](https://lumiguide-nour.vercel.app/lumiguide-pro.html): Discover the intelligent beauty device.
+- [Looks](https://lumiguide-nour.vercel.app/looks.html): Explore makeup styles and looks.
+- [About](https://lumiguide-nour.vercel.app/a-propos.html): Learn about the LumiGuide vision.
+- [Contact](https://lumiguide-nour.vercel.app/contact.html): Contact the LumiGuide team.
+
+## Products
+
+- [Pack Premium](https://lumiguide-nour.vercel.app/produit-premium.html)
+- [Pack Prestige](https://lumiguide-nour.vercel.app/produit-prestige.html)
+- [Skincare Kit](https://lumiguide-nour.vercel.app/produit-soins.html)
+- [Travel Kit](https://lumiguide-nour.vercel.app/produit-kit.html)
+- [Care Cartridges](https://lumiguide-nour.vercel.app/produit-cartouches.html)
+- [USB-C Cable](https://lumiguide-nour.vercel.app/produit-cable.html)
+- [Premium Case](https://lumiguide-nour.vercel.app/produit-etui.html)
